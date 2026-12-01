@@ -1,13 +1,13 @@
- LAB 4 - TRAO ĐỔI KHÓA DIFFIE–HELLMAN VÀ TCP SOCKET
+# LAB 4 - TRAO ĐỔI KHÓA DIFFIE–HELLMAN VÀ TCP SOCKET
 
- **Họ và tên:** Nguyễn Xuân Hải
- **MSSV:** 1150070010
- **Lớp:** 11_ĐH_TMĐT
+* **Họ và tên:** Nguyễn Xuân Hải
+* **MSSV:** 1150070010
+* **Lớp:** 11_ĐH_TMĐT
 
 - **Project:** `LAB4_DHSocket` (Java Maven - package `week_04`)
 - **Môi trường:** Apache NetBeans, JDK 17+, Microsoft SQL Server (`mssql-jdbc`)
 
- 1. Các phần đã hoàn thành
+## 1. Các phần đã hoàn thành
 
 - **Cấu trúc project & lớp dùng chung:**
   - Cấu hình `pom.xml` với thư viện `mssql-jdbc`.
